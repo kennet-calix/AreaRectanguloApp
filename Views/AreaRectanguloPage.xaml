@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="AreaRectanguloApp.Views.AreaRectanguloPage"
+    Title="Área del Rectángulo">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+
+            <Label 
+                Text="Cálculo del Área del Rectángulo"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#FF5050E0" />
+
+            <Label 
+                Text="Ingrese la base:"
+                FontSize="18" />
+
+            <Entry 
+                Placeholder="Ejemplo: 10"
+                Keyboard="Numeric"
+                Text="{Binding BaseRectangulo}" />
+
+            <Label 
+                Text="Ingrese la altura:"
+                FontSize="18" />
+
+            <Entry 
+                Placeholder="Ejemplo: 5"
+                Keyboard="Numeric"
+                Text="{Binding Altura}" />
+
+            <Button 
+                Text="Calcular Área"
+                Command="{Binding CalcularAreaCommand}"
+                BackgroundColor="DarkBlue"
+                TextColor="White"
+                CornerRadius="10" />
+
+            <Button 
+                Text="Limpiar"
+                Command="{Binding LimpiarCommand}"
+                BackgroundColor="Gray"
+                TextColor="White"
+                CornerRadius="10" />
+
+            <Label 
+                Text="{Binding Mensaje}"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="Green" />
+
+            <Label 
+                Text="Fórmula: Área = Base × Altura"
+                FontSize="16"
+                HorizontalOptions="Center"
+                TextColor="DarkGray" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
